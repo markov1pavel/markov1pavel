@@ -69,4 +69,4 @@ Replica of Instagram Reels UI.
 Feel free to reach out if you have any questions or want to collaborate!
 
 - **Email**: [markov1pavel@gmail.com](mailto:markov1pavel@gmail.com)
-- **LinkedIn**: [https://www.linkedin.com/in/markovvpavel](https://www.linkedin.com/in/markov1pavel/)
+- **LinkedIn**: [https://www.linkedin.com/in/markov1pavel](https://www.linkedin.com/in/markov1pavel)
