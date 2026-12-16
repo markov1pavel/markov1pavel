@@ -8,33 +8,9 @@ Welcome to my GitHub profile! Below, you'll find an overview of some of my proje
 
 Here are the projects hosted directly on my GitHub:
 
-### Ghostface: [GitHub](https://github.com/markovvpavel/ghostface)
+### Geneva Radio: [GitHub](https://github.com/markov1pavel/geneva-radio)
 
-![Project Screenshot](https://raw.githubusercontent.com/markovvpavel/markovvpavel/refs/heads/main/images/ghostface.png)
-
-**Description**:  
-Fintech startup providing payment infrastructure for crypto-deals.
-
-**Tech Stack**:
-
-- TypeScript
-- Next.js
-- Tailwind
-- Redux
-- Framer-Motion
-- Lenis Scroll
-- Express.js
-- TypeORM
-- PostgreSQL
-- JWT
-- Docker / Compose
-- Jest
-
----
-
-### Geneva Radio: [GitHub](https://github.com/markovvpavel/geneva-radio)
-
-![Project Screenshot](https://raw.githubusercontent.com/markovvpavel/markovvpavel/refs/heads/main/images/geneva-radio.png)
+![Project Screenshot](https://github.com/markov1pavel/markov1pavel/blob/main/images/geneva-radio.png?raw=true)
 
 **Description**:  
 Streaming music app. Part of the [Geneva Gallery](https://geneva-gallery.netlify.app) project.
@@ -47,26 +23,6 @@ Streaming music app. Part of the [Geneva Gallery](https://geneva-gallery.netlify
 - Redux
 - Netlify
 - BitBucket
-
----
-
-### Reels Player: [GitHub](https://github.com/markovvpavel/reels-player)
-
-![Project Screenshot](https://raw.githubusercontent.com/markovvpavel/markovvpavel/refs/heads/main/images/reels-player.png)
-
-**Description**:  
-Replica of Instagram Reels UI.
-
-**Tech Stack**:
-
-- TypeScript
-- Next.js
-- Tailwind
-- Redux
-- Netlify
-- BitBucket
-- Framer-Motion
-- Lenis Scroll
 
 ---
 
@@ -88,9 +44,29 @@ TypeScript project for managing Bitcoin wallets, sending transactions, calculati
 
 ---
 
+### Reels Player: [GitHub](https://github.com/markov1pavel/reels-player)
+
+![Project Screenshot](https://github.com/markov1pavel/markov1pavel/blob/main/images/reels-player.png?raw=true)
+
+**Description**:  
+Replica of Instagram Reels UI.
+
+**Tech Stack**:
+
+- TypeScript
+- Next.js
+- Tailwind
+- Redux
+- Netlify
+- BitBucket
+- Framer-Motion
+- Lenis Scroll
+
+---
+
 ## ✉️ Contact Me
 
 Feel free to reach out if you have any questions or want to collaborate!
 
-- **Email**: [markovvpavel@proton.me](mailto:markovvpavel@proton.me)
-- **LinkedIn**: [https://www.linkedin.com/in/markovvpavel](https://www.linkedin.com/in/markovvpavel)
+- **Email**: [markov1pavel@gmail.com](mailto:markov1pavel@gmail.com)
+- **LinkedIn**: [https://www.linkedin.com/in/markovvpavel](https://www.linkedin.com/in/markov1pavel/)
