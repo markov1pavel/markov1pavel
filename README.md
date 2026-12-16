@@ -70,9 +70,9 @@ Replica of Instagram Reels UI.
 
 ---
 
-### BTC Recipes: [GitHub](https://github.com/markovvpavel/btc-recipes)
+### BTC Recipes: [GitHub](https://github.com/markov1pavel/btc-recipes)
 
-![Project Screenshot](https://raw.githubusercontent.com/markovvpavel/markovvpavel/refs/heads/main/images/btc-recipes.png)
+![Project Screenshot](https://github.com/markov1pavel/markov1pavel/blob/main/images/btc-recipes.png?raw=true)
 
 **Description**:  
 TypeScript project for managing Bitcoin wallets, sending transactions, calculating fees, and tracking confirmations.
