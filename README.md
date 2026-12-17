@@ -8,24 +8,6 @@ Welcome to my GitHub profile! Below, you'll find an overview of some of my proje
 
 Here are the projects hosted directly on my GitHub:
 
-### Geneva Radio: [GitHub](https://github.com/markov1pavel/geneva-radio)
-
-![Project Screenshot](https://github.com/markov1pavel/markov1pavel/blob/main/images/geneva-radio.png?raw=true)
-
-**Description**:  
-Streaming music app. Part of the [Geneva Gallery](https://geneva-gallery.netlify.app) project.
-
-**Tech Stack**:
-
-- TypeScript
-- Next.js
-- Tailwind
-- Redux
-- Netlify
-- BitBucket
-
----
-
 ### BTC Recipes: [GitHub](https://github.com/markov1pavel/btc-recipes)
 
 ![Project Screenshot](https://github.com/markov1pavel/markov1pavel/blob/main/images/btc-recipes.png?raw=true)
@@ -41,6 +23,24 @@ TypeScript project for managing Bitcoin wallets, sending transactions, calculati
 - tiny-secp256k1
 - axios
 - uuid
+
+---
+
+### Geneva Radio: [GitHub](https://github.com/markov1pavel/geneva-radio)
+
+![Project Screenshot](https://github.com/markov1pavel/markov1pavel/blob/main/images/geneva-radio.png?raw=true)
+
+**Description**:  
+Streaming music app. Part of the [Geneva Gallery](https://geneva-gallery.netlify.app) project.
+
+**Tech Stack**:
+
+- TypeScript
+- Next.js
+- Tailwind
+- Redux
+- Netlify
+- BitBucket
 
 ---
 
